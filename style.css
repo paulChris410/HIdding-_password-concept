@@ -1,0 +1,85 @@
+*{
+    padding:0;
+    margin: 0;
+
+}
+body{
+    height: 100vh;
+    width:100vw ;
+   display: grid;
+   justify-content: center;
+align-items: center;
+
+}
+body.dark {
+    background-color: #222;
+    color: white;
+}
+
+body.dark #password  ::placeholder{
+
+    color: white;
+}
+
+body.dark #submit {
+    background-color: #666;
+    color: white;
+}
+
+#darkbtn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #333;
+    color: white;
+    transition: 0.5s ease-in-out background-color;
+}
+.sphere{
+   
+   
+  
+}
+h1{
+  margin-bottom:0rem ;  
+  text-align: center;
+  font-size: 1.8rem;
+
+
+
+}
+.box{
+    margin: auto 0;
+    
+
+    
+}
+#password{
+    padding: 1rem;
+    font-size: 1.5rem;
+    border: 1px solid black;
+    border-radius: 10px;
+    outline: none;
+    width: 20rem;
+    margin: 20px;
+    min-width: 120px;
+}
+#submit{
+    outline: none;
+    padding: 1rem;
+    border-radius: 15px;
+    width: 6rem;
+ border: 1px solid black;
+    font-size: 1.2rem;
+    margin-left: 10px;
+    height: 3.5rem;
+}
+#submit:hover{
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
